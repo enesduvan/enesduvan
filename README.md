@@ -1,15 +1,15 @@
 <h1 align="center">Hi there, I'm Enes Duvan 👋</h1>
 <p align="center">
-  <b>Software & Mobile App Developer</b>
+  <b>Android Developer (Kotlin & Jetpack Compose) | Computer Engineering Student</b>
 </p>
 
 ---
 
 ### 👨‍💻 About Me
-- 🔭 I’m currently working on **Android mobile applications** and **backend/API integrations**.
-- 🌱 Exploring modern architectures in **Kotlin**, **C#**, and **JavaScript**.
-- 💬 Ask me about **Android Development, Kotlin, C# Desktop Apps, and Web Technologies**.
-- 📫 How to reach me: **[enesduvan0@gmail.com](mailto:enesduvan0@gmail.com)**
+- 🔭 Currently building modern native Android applications with **Kotlin**, **Jetpack Compose**, **MVVM**, and **Clean Architecture**.
+- 🧩 Developing reusable Android modules and offline-first mobile utilities powered by on-device ML.
+- 🛠️ Experienced across mobile and backend ecosystems with **Kotlin**, **C# (.NET)**, **Python**, and **SQL**.
+- 📫 Reach me at: **[enesduvan0@gmail.com](mailto:enesduvan0@gmail.com)**
 
 ---
 
@@ -17,10 +17,12 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
@@ -28,10 +30,11 @@
 
 ### 📌 Featured Projects
 
-- 📱 **[Kotlin_instagram](https://github.com/enesduvan/Kotlin_instagram)** — Social media application clone built with Kotlin.
-- 🎮 **[Kenny_yakala](https://github.com/enesduvan/Kenny_yakala)** — Fun Android mini-game developed using Kotlin.
-- 🗂️ **[Personel_kayit_sistemi](https://github.com/enesduvan/Personel_kayit_sistemi)** — Personnel registration and management system built with C#.
-- 📷 **[kamera_api](https://github.com/enesduvan/kamera_api)** — Camera API implementation and testing using JavaScript.
+- 💰 **[ComposeCryptoApp](https://github.com/enesduvan/ComposeCryptoApp)** — Real-time cryptocurrency tracking app built with Jetpack Compose, MVVM, StateFlow, and Retrofit.
+- 🌍 **[ComposeCountryApp](https://github.com/enesduvan/ComposeCountryApp)** — Country explorer Android app developed using Jetpack Compose, MVVM, Retrofit, and Coil.
+- 🧭 **[NavigationModule](https://github.com/enesduvan/NavigationModule)** — Reusable modular navigation component designed for Jetpack Compose applications.
+- ✅ **[TaskFlow](https://github.com/enesduvan/TaskFlow)** — Task and workflow management Android application written in Kotlin.
+- 📸 **DuvanShot** *(Private)* — Offline-first Android screenshot organizer using on-device ML Kit OCR and rule-based categorization.
 
 ---
 
@@ -50,9 +53,4 @@
   <a href="mailto:enesduvan0@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <!-- LinkedIn veya diğer hesaplarını eklemek istersen aşağıdaki satırın yorum işaretini kaldırıp linkini yapıştırabilirsin:
-  <a href="https://linkedin.com/in/KULLANICI_ADIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  -->
 </p>
