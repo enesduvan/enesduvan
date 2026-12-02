@@ -1,56 +1,80 @@
-<h1 align="center">Hi there, I'm Enes Duvan 👋</h1>
+<h1 align="center">Hi, I'm Enes Duvan 👋</h1>
+
 <p align="center">
-  <b>Android Developer (Kotlin & Jetpack Compose) | Computer Engineering Student</b>
+  <strong>Software Developer | Android & Backend Development</strong><br/>
+  Building practical applications, exploring clean architecture, and turning ideas into working software.
+</p>
+
+<p align="center">
+  <a href="https://github.com/enesduvan">
+    <img src="https://komarev.com/ghpvc/?username=enesduvan&style=flat-square&color=blueviolet" alt="Profile views" />
+  </a>
+  <a href="mailto:enesduvan0@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20me-informational?style=flat-square&logo=gmail" alt="Email" />
+  </a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
-- 🔭 Currently building modern native Android applications with **Kotlin**, **Jetpack Compose**, **MVVM**, and **Clean Architecture**.
-- 🧩 Developing reusable Android modules and offline-first mobile utilities powered by on-device ML.
-- 🛠️ Experienced across mobile and backend ecosystems with **Kotlin**, **C# (.NET)**, **Python**, and **SQL**.
-- 📫 Reach me at: **[enesduvan0@gmail.com](mailto:enesduvan0@gmail.com)**
+## 👨‍💻 About Me
 
----
+- 🎓 Computer Engineering student focused on building real-world software projects.
+- 📱 Mainly developing native Android applications with **Kotlin** and **Jetpack Compose**.
+- 🏗️ Interested in **Clean Architecture**, modular design, MVVM, and maintainable code.
+- 🌐 Also working with **C# / .NET**, **ASP.NET Core**, **Python**, **SQL**, and Flutter.
+- 🧠 Interested in applied AI, on-device machine learning, automation, and data-driven applications.
+- 📫 Contact: **[enesduvan0@gmail.com](mailto:enesduvan0@gmail.com)**
 
-### 🛠️ Tech Stack & Tools
+## 🚀 Featured Projects
 
-<p align="left">
+A selection of projects from my repositories:
+
+| Project | Description | Technologies |
+|---|---|---|
+| [Duvance – Investment Simulator](https://github.com/enesduvan/Duvance-Investment-Sim) | Android investment and crypto market simulator with virtual portfolio tracking. | Kotlin, Android |
+| [DuvanShot](https://github.com/enesduvan/DuvanShot-App) | Screenshot organizer concept featuring on-device OCR, smart categorization, and text search. | Kotlin, Jetpack Compose, ML Kit |
+| [Kelepir Avı](https://github.com/enesduvan/kelepiravi) | Story-driven Android game project with item, market, and event systems. | Kotlin, Jetpack Compose, Room |
+| [TaskFlow](https://github.com/enesduvan/TaskFlow) | Modular task and time management application with authentication and local persistence. | Kotlin, Compose, Room, Firebase |
+| [MovieApiProject](https://github.com/enesduvan/MovieApiProject) | Layered movie and series management platform with API and admin interface. | C#, ASP.NET Core, EF Core, SQL Server |
+| [Personel Kayıt Sistemi](https://github.com/enesduvan/Personel_kayit_sistemi) | Personnel management automation with reporting, statistics, and database operations. | C#, WinForms, SQL Server |
+| [Smart Dictionary](https://github.com/enesduvan/Smart-Dictionary-App) | English dictionary with typo tolerance and fuzzy word matching. | Python, JSON |
+| [NavigationModule](https://github.com/enesduvan/NavigationModule) | Reusable navigation module for Compose-based Android applications. | Kotlin, Jetpack Compose |
+
+## 🧰 Tech Stack
+
+<p>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
----
+**Tools & concepts:** Android Studio · Visual Studio · MVVM · Clean Architecture · Room · Retrofit · KSP · Entity Framework Core · REST APIs
 
-### 📌 Featured Projects
-
-- 💰 **[ComposeCryptoApp](https://github.com/enesduvan/ComposeCryptoApp)** — Real-time cryptocurrency tracking app built with Jetpack Compose, MVVM, StateFlow, and Retrofit.
-- 🌍 **[ComposeCountryApp](https://github.com/enesduvan/ComposeCountryApp)** — Country explorer Android app developed using Jetpack Compose, MVVM, Retrofit, and Coil.
-- 🧭 **[NavigationModule](https://github.com/enesduvan/NavigationModule)** — Reusable modular navigation component designed for Jetpack Compose applications.
-- ✅ **[TaskFlow](https://github.com/enesduvan/TaskFlow)** — Task and workflow management Android application written in Kotlin.
-- 📸 **DuvanShot** *(Private)* — Offline-first Android screenshot organizer using on-device ML Kit OCR and rule-based categorization.
-
----
-
-### 📊 GitHub Stats
+## 📊 GitHub Overview
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=enesduvan&show_icons=true&theme=tokyonight&hide_border=true" alt="Enes's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=enesduvan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=enesduvan&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=enesduvan&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
 </p>
 
----
+## 🤝 Connect
 
-### 🤝 Connect With Me
-
-<p align="left">
+<p>
   <a href="mailto:enesduvan0@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
+  <a href="https://github.com/enesduvan">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
+
+---
+
+<p align="center"><i>Always learning, building, and improving — one project at a time.</i></p>
